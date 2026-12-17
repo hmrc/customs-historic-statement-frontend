@@ -7,7 +7,7 @@ import uk.gov.hmrc.versioning.SbtGitVersioning.autoImport.majorVersion
 lazy val appName: String = "customs-historic-statement-frontend"
 
 val silencerVersion = "1.7.16"
-val scala3_3_5      = "3.3.5"
+val scala3_3_5      = "3.3.6"
 val testDirectory   = "test"
 
 Global / lintUnusedKeysOnLoad := false

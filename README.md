@@ -31,10 +31,10 @@ There are a number of dependencies required to run the service.
 The easiest way to get started with these is via the service manager CLI - you can find the installation guide [here](https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/set-up-service-manager.html)
 
 | Command                                          | Description |
-| --------                                         | ------- |
+|--------------------------------------------------| ------- |
 | `sm2 --start CUSTOMS_FINANCIALS_ALL`             | Runs all dependencies |
 | `sm2 -s`                                         | Shows running services |
-| `sm2 --stop CUSTOMS_HISTORIC_STATEMENT` | Stop the micro service  |
+| `sm2 --stop CUSTOMS_HISTORIC_STATEMENT_FRONTEND` | Stop the micro service  |
 | `sbt run`                                        | (from root dir) to compile the current service with your changes |
 
 
